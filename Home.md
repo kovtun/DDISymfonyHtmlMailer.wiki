@@ -25,9 +25,9 @@ Parameters
 _public_ `getMessage( string $name, array $parameters = array() )` 
 
 Parameters
-
+```
     string $name;
-    
+```    
 `$name` must correspond to twig file
           
      array $parameters;
