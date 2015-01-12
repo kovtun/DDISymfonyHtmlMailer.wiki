@@ -29,17 +29,15 @@ Parameters
     string $name;
 ```    
 `$name` must correspond to twig file
-          
+```php          
      array $parameters;
-     
+```     
 `$parameters` to substitute to the rendering file
 
 Returns
-
+```php
     Swift_Message()
-    
+```    
 ###Properties summary
 
 _protected_ `Twig_Environment` `$twig_env`
-
-    <table class="summary table table-bordered table-striped" id="properties">
