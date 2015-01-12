@@ -32,7 +32,7 @@ Parameters
           
      array $parameters;
      
-$parameters to substitute to the rendering file
+`$parameters` to substitute to the rendering file
 
 Returns
 
@@ -40,6 +40,6 @@ Returns
     
 ###Properties summary
 
-_protected_ Twig_Environment `$twig_env`
+_protected_ `Twig_Environment` `$twig_env`
 
     <table class="summary table table-bordered table-striped" id="properties">
